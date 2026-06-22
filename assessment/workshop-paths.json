@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "series_name": "Taming the Cost Beast: AI-Native Startup Edition",
+  "mapping": [
+    {
+      "lowest_scoring_dimension": "workflow_cost_visibility",
+      "recommended_session": "AI Unit Economics 101"
+    },
+    {
+      "lowest_scoring_dimension": "premium_model_justification",
+      "recommended_session": "Model Routing"
+    },
+    {
+      "lowest_scoring_dimension": "smaller_model_opportunities",
+      "recommended_session": "Model Routing"
+    },
+    {
+      "lowest_scoring_dimension": "prompt_context_caching",
+      "recommended_session": "Prompt and Context Caching"
+    },
+    {
+      "lowest_scoring_dimension": "api_vs_runtime_inference",
+      "recommended_session": "When Not to Ask the Model"
+    },
+    {
+      "lowest_scoring_dimension": "retrieval_rag_discipline",
+      "recommended_session": "RAG Cost Hygiene"
+    },
+    {
+      "lowest_scoring_dimension": "deterministic_workflow_steps",
+      "recommended_session": "Workflow Decomposition"
+    },
+    {
+      "lowest_scoring_dimension": "agent_runtime_limits",
+      "recommended_session": "Agent Runtime Budgets"
+    },
+    {
+      "lowest_scoring_dimension": "human_review_escalation",
+      "recommended_session": "Risk-Based Human Oversight"
+    },
+    {
+      "lowest_scoring_dimension": "cost_per_completed_task",
+      "recommended_session": "Investor-Ready AI Unit Economics"
+    }
+  ]
+}

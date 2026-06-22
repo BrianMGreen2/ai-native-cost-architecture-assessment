@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "raw_score": {
+    "min": 0,
+    "max": 30,
+    "formula": "sum(dimension_scores)"
+  },
+  "weighted_score": {
+    "min": 0,
+    "max": 100,
+    "formula": "sum((dimension_score / 3) * dimension_weight) * 100"
+  },
+  "tiers": [
+    {
+      "id": "tier_1",
+      "label": "Demo-Driven Architecture",
+      "min_inclusive": 0,
+      "max_inclusive": 25
+    },
+    {
+      "id": "tier_2",
+      "label": "Emerging Cost Awareness",
+      "min_inclusive": 26,
+      "max_inclusive": 50
+    },
+    {
+      "id": "tier_3",
+      "label": "Cost-Aware Builder",
+      "min_inclusive": 51,
+      "max_inclusive": 75
+    },
+    {
+      "id": "tier_4",
+      "label": "Investor-Ready Cost Architecture",
+      "min_inclusive": 76,
+      "max_inclusive": 100
+    }
+  ],
+  "score_labels": {
+    "0": "Not defined",
+    "1": "Informal / ad hoc",
+    "2": "Partially designed",
+    "3": "Designed, measured, and governed"
+  }
+}

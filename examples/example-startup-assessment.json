@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "workflow_assessed": "AI research assistant for startup market scans",
+  "company_stage": "prototype",
+  "workflow_type": "agent",
+  "responses": {
+    "workflow_cost_visibility": 1,
+    "premium_model_justification": 1,
+    "smaller_model_opportunities": 0,
+    "prompt_context_caching": 1,
+    "api_vs_runtime_inference": 1,
+    "retrieval_rag_discipline": 2,
+    "deterministic_workflow_steps": 1,
+    "agent_runtime_limits": 0,
+    "human_review_escalation": 1,
+    "cost_per_completed_task": 0
+  },
+  "raw_score": 8,
+  "weighted_score_estimate": 26.0,
+  "tier": "Emerging Cost Awareness",
+  "primary_archetype": "The Agentic Over-Orchestrator",
+  "secondary_archetype": "The Impressive Demo",
+  "recommended_next_workshop": "Agent Runtime Budgets",
+  "suggested_30_day_action": "Define maximum tool calls, retries, and retrieval steps for one agent."
+}

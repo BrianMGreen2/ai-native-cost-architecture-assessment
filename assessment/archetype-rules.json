@@ -1,0 +1,172 @@
+{
+  "version": "1.0.0",
+  "confidence_thresholds": {
+    "strong_match": 0.75,
+    "moderate_match_min": 0.5,
+    "weak_match_below": 0.5
+  },
+  "archetypes": [
+    {
+      "id": "impressive_demo",
+      "label": "The Impressive Demo",
+      "criteria": [
+        {
+          "dimension_id": "workflow_cost_visibility",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "cost_per_completed_task",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "premium_model_justification",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "agent_runtime_limits",
+          "operator": "<=",
+          "value": 1
+        }
+      ],
+      "primary_recommendation": "Map one core workflow and estimate cost per completed task."
+    },
+    {
+      "id": "model_heavy_builder",
+      "label": "The Model-Heavy Builder",
+      "criteria": [
+        {
+          "dimension_id": "premium_model_justification",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "smaller_model_opportunities",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "api_vs_runtime_inference",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "deterministic_workflow_steps",
+          "operator": "<=",
+          "value": 1
+        }
+      ],
+      "primary_recommendation": "Build an API vs Inference Decision Map and Task-to-Model Routing Matrix."
+    },
+    {
+      "id": "context_bloater",
+      "label": "The Context Bloater",
+      "criteria": [
+        {
+          "dimension_id": "prompt_context_caching",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "retrieval_rag_discipline",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "cost_per_completed_task",
+          "operator": "<=",
+          "value": 1
+        }
+      ],
+      "primary_recommendation": "Build a Prompt Component & Caching Map and RAG Cost Hygiene Checklist."
+    },
+    {
+      "id": "agentic_over_orchestrator",
+      "label": "The Agentic Over-Orchestrator",
+      "criteria": [
+        {
+          "dimension_id": "agent_runtime_limits",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "workflow_cost_visibility",
+          "operator": "<=",
+          "value": 1
+        },
+        {
+          "dimension_id": "human_review_escalation",
+          "operator": "<=",
+          "value": 1
+        }
+      ],
+      "primary_recommendation": "Define an Agent Runtime Budget and escalation policy."
+    },
+    {
+      "id": "cost_aware_operator",
+      "label": "The Cost-Aware Operator",
+      "criteria": [
+        {
+          "dimension_id": "workflow_cost_visibility",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "cost_per_completed_task",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "premium_model_justification",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "human_review_escalation",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "primary_recommendation": "Strengthen telemetry, evaluation, and investor-ready unit economics."
+    },
+    {
+      "id": "architecture_as_moat_startup",
+      "label": "The Architecture-as-Moat Startup",
+      "criteria": [
+        {
+          "dimension_id": "workflow_cost_visibility",
+          "operator": "==",
+          "value": 3
+        },
+        {
+          "dimension_id": "cost_per_completed_task",
+          "operator": "==",
+          "value": 3
+        },
+        {
+          "dimension_id": "agent_runtime_limits",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "prompt_context_caching",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "api_vs_runtime_inference",
+          "operator": ">=",
+          "value": 2
+        },
+        {
+          "dimension_id": "retrieval_rag_discipline",
+          "operator": ">=",
+          "value": 2
+        }
+      ],
+      "primary_recommendation": "Package the architecture story for investors, enterprise buyers, and strategic partners."
+    }
+  ]
+}

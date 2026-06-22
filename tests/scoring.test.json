@@ -1,0 +1,58 @@
+{
+  "description": "Basic scoring test cases for AI-Native Cost Architecture Self-Assessment.",
+  "tests": [
+    {
+      "name": "all_zero_scores",
+      "input_scores": {
+        "workflow_cost_visibility": 0,
+        "premium_model_justification": 0,
+        "smaller_model_opportunities": 0,
+        "prompt_context_caching": 0,
+        "api_vs_runtime_inference": 0,
+        "retrieval_rag_discipline": 0,
+        "deterministic_workflow_steps": 0,
+        "agent_runtime_limits": 0,
+        "human_review_escalation": 0,
+        "cost_per_completed_task": 0
+      },
+      "expected_raw_score": 0,
+      "expected_weighted_score": 0,
+      "expected_tier": "Demo-Driven Architecture"
+    },
+    {
+      "name": "all_three_scores",
+      "input_scores": {
+        "workflow_cost_visibility": 3,
+        "premium_model_justification": 3,
+        "smaller_model_opportunities": 3,
+        "prompt_context_caching": 3,
+        "api_vs_runtime_inference": 3,
+        "retrieval_rag_discipline": 3,
+        "deterministic_workflow_steps": 3,
+        "agent_runtime_limits": 3,
+        "human_review_escalation": 3,
+        "cost_per_completed_task": 3
+      },
+      "expected_raw_score": 30,
+      "expected_weighted_score": 100,
+      "expected_tier": "Investor-Ready Cost Architecture"
+    },
+    {
+      "name": "mixed_emerging_cost_awareness",
+      "input_scores": {
+        "workflow_cost_visibility": 1,
+        "premium_model_justification": 1,
+        "smaller_model_opportunities": 0,
+        "prompt_context_caching": 1,
+        "api_vs_runtime_inference": 1,
+        "retrieval_rag_discipline": 2,
+        "deterministic_workflow_steps": 1,
+        "agent_runtime_limits": 0,
+        "human_review_escalation": 1,
+        "cost_per_completed_task": 0
+      },
+      "expected_raw_score": 8,
+      "expected_tier": "Emerging Cost Awareness"
+    }
+  ]
+}

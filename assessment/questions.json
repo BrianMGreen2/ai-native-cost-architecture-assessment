@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "assessment_name": "AI-Native Cost Architecture Self-Assessment",
+  "scale": {
+    "0": "Not defined",
+    "1": "Informal / ad hoc",
+    "2": "Partially designed",
+    "3": "Designed, measured, and governed"
+  },
+  "questions": [
+    {
+      "dimension_id": "workflow_cost_visibility",
+      "question": "Do you know which workflows or user actions drive the most compute cost?",
+      "why_it_matters": "AI cost should be measured per completed workflow, not only by model usage.",
+      "evidence_examples": [
+        "Cost dashboards by workflow or user action",
+        "Known top cost drivers",
+        "Model, retrieval, API, storage, orchestration, and review costs tracked separately"
+      ],
+      "recommended_lab": "AI Unit Economics 101"
+    },
+    {
+      "dimension_id": "premium_model_justification",
+      "question": "Have you identified which tasks truly require premium or frontier models?",
+      "why_it_matters": "Premium models should be reserved for tasks that justify the cost through complexity, risk, or value.",
+      "evidence_examples": [
+        "Documented premium model use cases",
+        "Quality comparisons across model tiers",
+        "Criteria for when stronger models are required"
+      ],
+      "recommended_lab": "Model Routing"
+    },
+    {
+      "dimension_id": "smaller_model_opportunities",
+      "question": "Have you identified which tasks can use smaller, cheaper, local, or specialized models?",
+      "why_it_matters": "Not every task requires expensive reasoning. Classification, formatting, routing, extraction, and simple summarization may not need the most powerful model.",
+      "evidence_examples": [
+        "Smaller models used for classification or routing",
+        "Local or specialized model options tested",
+        "Task-to-model routing map"
+      ],
+      "recommended_lab": "Model Routing"
+    },
+    {
+      "dimension_id": "prompt_context_caching",
+      "question": "Have you identified which prompts, instructions, schemas, policies, or repeated context can be cached or reused?",
+      "why_it_matters": "Repeated context can quietly create unnecessary cost and latency.",
+      "evidence_examples": [
+        "Prompt component library",
+        "Cached system instructions",
+        "Reusable schemas and output templates",
+        "Cache-hit monitoring"
+      ],
+      "recommended_lab": "Prompt and Context Caching"
+    },
+    {
+      "dimension_id": "api_vs_runtime_inference",
+      "question": "Have you identified which data should come from APIs or structured systems instead of model inference?",
+      "why_it_matters": "Do not ask the model to infer what a governed data source already knows.",
+      "evidence_examples": [
+        "Source-of-truth inventory",
+        "API decision map",
+        "Structured data retrieval for status, identity, eligibility, scheduling, pricing, or records"
+      ],
+      "recommended_lab": "When Not to Ask the Model"
+    },
+    {
+      "dimension_id": "retrieval_rag_discipline",
+      "question": "Have you identified which information should be retrieved, how it should be chunked, and how much context is enough?",
+      "why_it_matters": "Retrieval can improve trust, but poor retrieval can create context bloat, cost, and unreliable answers.",
+      "evidence_examples": [
+        "Source authority hierarchy",
+        "Chunking strategy",
+        "Retrieval limits",
+        "Citation requirements",
+        "Retrieval precision/recall monitoring"
+      ],
+      "recommended_lab": "RAG Cost Hygiene"
+    },
+    {
+      "dimension_id": "deterministic_workflow_steps",
+      "question": "Have you identified which steps should be handled by rules, structured logic, templates, or deterministic workflows instead of generative inference?",
+      "why_it_matters": "Some tasks do not need AI reasoning. Deterministic steps can reduce cost and increase reliability.",
+      "evidence_examples": [
+        "Workflow decomposition",
+        "Rules for routing, validation, thresholds, or eligibility",
+        "Templates for standardized outputs",
+        "Deterministic checks before or after model calls"
+      ],
+      "recommended_lab": "Workflow Decomposition"
+    },
+    {
+      "dimension_id": "agent_runtime_limits",
+      "question": "Have you defined limits for agent loops, retries, tool calls, retrieval steps, token use, or time spent per task?",
+      "why_it_matters": "Agentic systems can create runaway cost without explicit budgets and stop conditions.",
+      "evidence_examples": [
+        "Tool-call limits",
+        "Retry limits",
+        "Token budgets",
+        "Loop stop conditions",
+        "Cost ceilings per task",
+        "Agent run logs"
+      ],
+      "recommended_lab": "Agent Runtime Budgets"
+    },
+    {
+      "dimension_id": "human_review_escalation",
+      "question": "Have you defined which actions require human review, approval, or escalation?",
+      "why_it_matters": "Human review should be used where risk justifies it, not as an undefined fallback for every uncertain case.",
+      "evidence_examples": [
+        "Escalation criteria",
+        "Human-in-the-loop workflow",
+        "Confidence thresholds",
+        "Risk-based review queues",
+        "Review outcome tracking"
+      ],
+      "recommended_lab": "Risk-Based Human Oversight"
+    },
+    {
+      "dimension_id": "cost_per_completed_task",
+      "question": "Do you know what it costs to complete the AI workflow today, and how that cost changes as usage grows?",
+      "why_it_matters": "Investors and enterprise buyers will increasingly want evidence that AI unit economics improve with scale.",
+      "evidence_examples": [
+        "Cost per completed workflow",
+        "Gross margin modeling",
+        "Sensitivity analysis by volume, model price, context length, and usage pattern",
+        "Investor-ready cost explanation"
+      ],
+      "recommended_lab": "Investor-Ready AI Unit Economics"
+    }
+  ]
+}

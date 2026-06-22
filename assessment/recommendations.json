@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "recommendations": [
+    {
+      "dimension_id": "workflow_cost_visibility",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Select one core workflow and map each system step.",
+        "Separate model, retrieval, API, storage, orchestration, logging, and human review costs.",
+        "Create a first-pass cost per completed task estimate."
+      ],
+      "suggested_30_day_action": "Estimate cost per completed workflow for one core product action."
+    },
+    {
+      "dimension_id": "premium_model_justification",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Identify every task currently routed to a premium model.",
+        "Define why each task requires a premium model.",
+        "Test a smaller or cheaper model for at least one low-risk task."
+      ],
+      "suggested_30_day_action": "Identify three tasks currently using premium models that could be routed to smaller models."
+    },
+    {
+      "dimension_id": "smaller_model_opportunities",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Decompose the workflow into classification, extraction, routing, summarization, reasoning, and generation steps.",
+        "Identify low-complexity steps suitable for smaller models or deterministic logic.",
+        "Create a task-to-model routing matrix."
+      ],
+      "suggested_30_day_action": "Create a first-pass task-to-model routing map."
+    },
+    {
+      "dimension_id": "prompt_context_caching",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Map stable prompt components such as system instructions, schemas, policies, and output templates.",
+        "Separate stable context from dynamic user or workflow context.",
+        "Identify cache candidates and ownership."
+      ],
+      "suggested_30_day_action": "Create a prompt component map for one high-volume workflow."
+    },
+    {
+      "dimension_id": "api_vs_runtime_inference",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Inventory source-of-truth data needed by the workflow.",
+        "Identify data currently inferred by the model that should come from an API or structured system.",
+        "Document when to retrieve, infer, or escalate."
+      ],
+      "suggested_30_day_action": "Identify source-of-truth data that should come from APIs instead of inference."
+    },
+    {
+      "dimension_id": "retrieval_rag_discipline",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Review document chunking strategy.",
+        "Define source authority and retrieval limits.",
+        "Track context length and relevance for high-volume queries."
+      ],
+      "suggested_30_day_action": "Review retrieval chunks for one high-volume knowledge workflow."
+    },
+    {
+      "dimension_id": "deterministic_workflow_steps",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Identify workflow steps that can be handled by rules, templates, or structured logic.",
+        "Use deterministic checks before or after model calls where possible.",
+        "Avoid using generative inference for simple routing or validation."
+      ],
+      "suggested_30_day_action": "Replace one unnecessary model inference step with a deterministic rule or template."
+    },
+    {
+      "dimension_id": "agent_runtime_limits",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Define maximum tool calls, retries, retrieval steps, and token use per task.",
+        "Set stop conditions and escalation triggers.",
+        "Log agent runs and monitor anomalies."
+      ],
+      "suggested_30_day_action": "Define maximum tool calls, retries, and retrieval steps for one agent."
+    },
+    {
+      "dimension_id": "human_review_escalation",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Define risk-based human review criteria.",
+        "Create escalation triggers based on uncertainty, cost, user impact, or compliance sensitivity.",
+        "Track human review outcomes."
+      ],
+      "suggested_30_day_action": "Create human escalation criteria for one high-risk workflow."
+    },
+    {
+      "dimension_id": "cost_per_completed_task",
+      "when_score_lte": 1,
+      "recommendations": [
+        "Calculate model, retrieval, API, orchestration, logging, and review cost per completed workflow.",
+        "Model how cost changes at 10x usage.",
+        "Create a one-slide investor explanation of AI unit economics."
+      ],
+      "suggested_30_day_action": "Build a one-slide investor explanation of AI unit economics."
+    }
+  ]
+}

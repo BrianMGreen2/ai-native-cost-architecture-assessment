@@ -1,0 +1,106 @@
+{
+  "version": "1.0.0",
+  "assessment_name": "AI-Native Cost Architecture Self-Assessment",
+  "dimensions": [
+    {
+      "id": "workflow_cost_visibility",
+      "label": "Workflow Cost Visibility",
+      "weight": 0.12,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Measures whether the team knows which workflows or actions drive compute cost."
+    },
+    {
+      "id": "premium_model_justification",
+      "label": "Premium Model Justification",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Evaluates whether expensive models are used only where complexity, risk, or value justify them."
+    },
+    {
+      "id": "smaller_model_opportunities",
+      "label": "Smaller Model Opportunities",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Evaluates whether tasks can be routed to smaller, cheaper, local, or specialized models."
+    },
+    {
+      "id": "prompt_context_caching",
+      "label": "Prompt & Context Caching",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Measures whether reusable prompts, schemas, instructions, or repeated context are identified and cached."
+    },
+    {
+      "id": "api_vs_runtime_inference",
+      "label": "API vs Runtime Inference",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Evaluates whether source-of-truth data is retrieved rather than inferred unnecessarily."
+    },
+    {
+      "id": "retrieval_rag_discipline",
+      "label": "Retrieval & RAG Discipline",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Measures whether retrieval, chunking, source authority, and context size are managed intentionally."
+    },
+    {
+      "id": "deterministic_workflow_steps",
+      "label": "Deterministic Workflow Steps",
+      "weight": 0.08,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Evaluates whether rules, templates, or structured logic are used where generative inference is unnecessary."
+    },
+    {
+      "id": "agent_runtime_limits",
+      "label": "Agent Runtime Limits",
+      "weight": 0.12,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Measures whether loops, tool calls, retries, token use, and autonomy are bounded."
+    },
+    {
+      "id": "human_review_escalation",
+      "label": "Human Review & Escalation",
+      "weight": 0.08,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Evaluates whether human oversight is targeted to risk, uncertainty, or business impact."
+    },
+    {
+      "id": "cost_per_completed_task",
+      "label": "Cost per Completed Task",
+      "weight": 0.1,
+      "range": [
+        0,
+        3
+      ],
+      "purpose": "Measures whether the team understands unit cost today and how it changes with scale."
+    }
+  ]
+}
